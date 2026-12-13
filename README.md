@@ -120,3 +120,10 @@ ruff check . && ruff format --check .
 ```
 
 CI runs lint and tests on Python 3.10 and 3.12 for every push and pull request.
+
+## Contributors
+
+- [@Premchand006](https://github.com/Premchand006)
+- [@Sri-Krishna-V](https://github.com/Sri-Krishna-V)
+
+See the [full contributor list](https://github.com/Premchand006/Credit-Card-Fraud-Detection/graphs/contributors).
