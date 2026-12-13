@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data: the full dataset is ~150 MB, fetch it with `fraud-download`.
+data/*
+!data/unseen_creditcard_sample.csv
+
+# Generated artefacts
+models/
+reports/
+predictions*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
